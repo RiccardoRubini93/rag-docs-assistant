@@ -1,0 +1,2952 @@
+{
+  "timestamp": "2026-12-12T17:00:05",
+  "mode": "fake",
+  "base_url": "http://localhost:8000/api/v1",
+  "documents": {
+    "brightwater_budget_2026.xlsx": {
+      "id": "953de67b-04ad-4b13-be25-8907d5d84954",
+      "status": "ready",
+      "pages": 2,
+      "warnings": [],
+      "error": null
+    },
+    "brightwater_expense_policy.pdf": {
+      "id": "69a14ba6-6f4c-487e-a690-42aad992f351",
+      "status": "ready",
+      "pages": 3,
+      "warnings": [],
+      "error": null
+    },
+    "brightwater_onboarding_handbook.docx": {
+      "id": "a8e37b32-f19e-4ef7-9978-9e27fefc9a07",
+      "status": "ready",
+      "pages": 1,
+      "warnings": [],
+      "error": null
+    },
+    "brightwater_price_list_scan.pdf": {
+      "id": "7e3c8423-46db-42bc-acba-fac672a9c7fb",
+      "status": "ready",
+      "pages": 2,
+      "warnings": [],
+      "error": null
+    },
+    "brightwater_travel_policy.pdf": {
+      "id": "76ffd4af-2098-49f5-a007-427af69065f2",
+      "status": "ready",
+      "pages": 5,
+      "warnings": [],
+      "error": null
+    }
+  },
+  "metrics": {
+    "questions_total": 34,
+    "answerable": 27,
+    "unanswerable": 7,
+    "retrieval_source": "trace+db",
+    "retrieval_hit_at_5": 1.0,
+    "retrieval_mrr": 0.9907407407407407,
+    "multi_doc_full_coverage_at_5": 1.0,
+    "page_accuracy": 1.0,
+    "citations_total": 29,
+    "citations_valid": 29,
+    "citation_validity": 1.0,
+    "fact_presence_mean": 0.9444444444444444,
+    "fact_presence_full": 0.8888888888888888,
+    "unanswerable_fallback_rate": 1.0,
+    "near_miss_fallback_rate": 0.0,
+    "near_miss_answered": [
+      "u06",
+      "u07"
+    ],
+    "unanswerable_answered": [
+      "u06",
+      "u07"
+    ],
+    "unanswerable_with_citations": [
+      "u06",
+      "u07"
+    ],
+    "false_fallbacks": 0,
+    "false_fallback_rate": 0.0,
+    "errors": [],
+    "latency_mean_s": 0.010588235294117647
+  },
+  "by_type": {
+    "docx": {
+      "n": 2,
+      "hit5": 1.0,
+      "mrr": 1.0,
+      "page_accuracy": 1.0,
+      "fact_presence": 1.0,
+      "false_fallbacks": 0
+    },
+    "follow_up": {
+      "n": 4,
+      "hit5": 1.0,
+      "mrr": 1.0,
+      "page_accuracy": 1.0,
+      "fact_presence": 1.0,
+      "false_fallbacks": 0
+    },
+    "multi_doc": {
+      "n": 3,
+      "hit5": 1.0,
+      "mrr": 1.0,
+      "page_accuracy": 1.0,
+      "fact_presence": 0.5,
+      "false_fallbacks": 0
+    },
+    "scanned": {
+      "n": 3,
+      "hit5": 1.0,
+      "mrr": 1.0,
+      "page_accuracy": 1.0,
+      "fact_presence": 1.0,
+      "false_fallbacks": 0
+    },
+    "single_doc": {
+      "n": 10,
+      "hit5": 1.0,
+      "mrr": 1.0,
+      "page_accuracy": 1.0,
+      "fact_presence": 1.0,
+      "false_fallbacks": 0
+    },
+    "table": {
+      "n": 2,
+      "hit5": 1.0,
+      "mrr": 1.0,
+      "page_accuracy": 1.0,
+      "fact_presence": 1.0,
+      "false_fallbacks": 0
+    },
+    "xlsx": {
+      "n": 3,
+      "hit5": 1.0,
+      "mrr": 0.9166666666666666,
+      "page_accuracy": 1.0,
+      "fact_presence": 1.0,
+      "false_fallbacks": 0
+    }
+  },
+  "results": [
+    {
+      "id": "q01",
+      "type": "single_doc",
+      "question": "What is the hotel rate cap per night in London?",
+      "follow_up_of": null,
+      "near_miss": false,
+      "latency_s": 0.02,
+      "error": null,
+      "status": "answered",
+      "answer": "3. Hotels and accommodation  The hotel rate cap is 140 euros per night in standard cities and 190 euros per night in Zurich, London and New York. Breakfast is included in the cap when it is part of the room rate. Rooms are booked through the same portal as flights. Longer stays of more than 14 night [1]",
+      "standalone_query": "What is the hotel rate cap per night in London?",
+      "decision_node": "finalize",
+      "citations": [
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 3,
+          "sheet": null,
+          "valid": true,
+          "method": "local-file",
+          "reason": ""
+        }
+      ],
+      "retrieved": [
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 3,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 4,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_onboarding_handbook.docx",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 3,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_budget_2026.xlsx",
+          "page": 2,
+          "sheet": "Headcount"
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 5,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 2,
+          "sheet": null
+        }
+      ],
+      "retrieval_source": "trace+db",
+      "hit5": 1.0,
+      "rr": 1.0,
+      "facts_found": [
+        "190 euros"
+      ],
+      "facts_expected": [
+        "190 euros"
+      ],
+      "fact_presence": 1.0,
+      "has_cite_on_expected": true
+    },
+    {
+      "id": "q02",
+      "type": "single_doc",
+      "question": "How many days before departure must a domestic business trip be approved by the line manager?",
+      "follow_up_of": null,
+      "near_miss": false,
+      "latency_s": 0.01,
+      "error": null,
+      "status": "answered",
+      "answer": "1. Purpose and approval of business trips  Domestic business trips must be approved by the line manager at least 5 working days before departure. This travel policy applies to every employee of Brightwater Logistics who travels for work. Trips abroad need the additional written approval of the depar [1]",
+      "standalone_query": "How many days before departure must a domestic business trip be approved by the line manager?",
+      "decision_node": "finalize",
+      "citations": [
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 1,
+          "sheet": null,
+          "valid": true,
+          "method": "local-file",
+          "reason": ""
+        }
+      ],
+      "retrieved": [
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 3,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 4,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 5,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_onboarding_handbook.docx",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 3,
+          "sheet": null
+        }
+      ],
+      "retrieval_source": "trace+db",
+      "hit5": 1.0,
+      "rr": 1.0,
+      "facts_found": [
+        "5 working days"
+      ],
+      "facts_expected": [
+        "5 working days"
+      ],
+      "fact_presence": 1.0,
+      "has_cite_on_expected": true
+    },
+    {
+      "id": "q03",
+      "type": "single_doc",
+      "question": "What is the meal allowance per day for international trips?",
+      "follow_up_of": null,
+      "near_miss": false,
+      "latency_s": 0.01,
+      "error": null,
+      "status": "answered",
+      "answer": "4. Daily allowance and mileage  The meal allowance is 45 euros per day for domestic trips and 60 euros per day for international trips. Employees who use a private car for business are paid 0.30 euros per kilometre. Parking and tolls are reimbursed against receipts. Meals provided by the host or by [1]",
+      "standalone_query": "What is the meal allowance per day for international trips?",
+      "decision_node": "finalize",
+      "citations": [
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 4,
+          "sheet": null,
+          "valid": true,
+          "method": "local-file",
+          "reason": ""
+        }
+      ],
+      "retrieved": [
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 4,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 3,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_onboarding_handbook.docx",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 3,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 5,
+          "sheet": null
+        }
+      ],
+      "retrieval_source": "trace+db",
+      "hit5": 1.0,
+      "rr": 1.0,
+      "facts_found": [
+        "60 euros"
+      ],
+      "facts_expected": [
+        "60 euros"
+      ],
+      "fact_presence": 1.0,
+      "has_cite_on_expected": true
+    },
+    {
+      "id": "q04",
+      "type": "single_doc",
+      "question": "Within how many days must an expense claim be submitted in the Expensio tool?",
+      "follow_up_of": null,
+      "near_miss": false,
+      "latency_s": 0.01,
+      "error": null,
+      "status": "answered",
+      "answer": "1. Submitting an expense claim  Expense claims must be submitted in the Expensio tool within 30 days after the end of the trip. A receipt is mandatory for every single item above 25 euros. Photos of receipts are accepted if all amounts are readable. Claims submitted late are paid only with the writt [1]",
+      "standalone_query": "Within how many days must an expense claim be submitted in the Expensio tool?",
+      "decision_node": "finalize",
+      "citations": [
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 1,
+          "sheet": null,
+          "valid": true,
+          "method": "local-file",
+          "reason": ""
+        }
+      ],
+      "retrieved": [
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 3,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 5,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 4,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_onboarding_handbook.docx",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_onboarding_handbook.docx",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 1,
+          "sheet": null
+        }
+      ],
+      "retrieval_source": "trace+db",
+      "hit5": 1.0,
+      "rr": 1.0,
+      "facts_found": [
+        "30 days"
+      ],
+      "facts_expected": [
+        "30 days"
+      ],
+      "fact_presence": 1.0,
+      "has_cite_on_expected": true
+    },
+    {
+      "id": "q05",
+      "type": "single_doc",
+      "question": "On which day of the month are approved expense claims paid?",
+      "follow_up_of": null,
+      "near_miss": false,
+      "latency_s": 0.01,
+      "error": null,
+      "status": "answered",
+      "answer": "2. Approval and payment  Line managers approve expense claims within 5 working days and approved claims are paid on the 25th of the month. Claims above 2,000 euros additionally require the approval of the finance director. Payment is made together with the monthly payroll run to the bank account sto [1]",
+      "standalone_query": "On which day of the month are approved expense claims paid?",
+      "decision_node": "finalize",
+      "citations": [
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 2,
+          "sheet": null,
+          "valid": true,
+          "method": "local-file",
+          "reason": ""
+        }
+      ],
+      "retrieved": [
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 4,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_onboarding_handbook.docx",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 5,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 3,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_onboarding_handbook.docx",
+          "page": 1,
+          "sheet": null
+        }
+      ],
+      "retrieval_source": "trace+db",
+      "hit5": 1.0,
+      "rr": 1.0,
+      "facts_found": [
+        "25th"
+      ],
+      "facts_expected": [
+        "25th"
+      ],
+      "fact_presence": 1.0,
+      "has_cite_on_expected": true
+    },
+    {
+      "id": "q06",
+      "type": "single_doc",
+      "question": "Which items are not reimbursable according to the expense policy?",
+      "follow_up_of": null,
+      "near_miss": false,
+      "latency_s": 0.01,
+      "error": null,
+      "status": "answered",
+      "answer": "3. Items that are not reimbursable  Alcohol, traffic fines and personal entertainment are not reimbursable. Cash advances of up to 500 euros can be requested 10 working days before the trip. Unused advances must be returned within 14 days after the trip. Corporate credit cards are issued only to emp [1]",
+      "standalone_query": "Which items are not reimbursable according to the expense policy?",
+      "decision_node": "finalize",
+      "citations": [
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 3,
+          "sheet": null,
+          "valid": true,
+          "method": "local-file",
+          "reason": ""
+        }
+      ],
+      "retrieved": [
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 3,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 5,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 4,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_onboarding_handbook.docx",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_budget_2026.xlsx",
+          "page": 2,
+          "sheet": "Headcount"
+        },
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 1,
+          "sheet": null
+        }
+      ],
+      "retrieval_source": "trace+db",
+      "hit5": 1.0,
+      "rr": 1.0,
+      "facts_found": [
+        "alcohol",
+        "traffic fines"
+      ],
+      "facts_expected": [
+        "alcohol",
+        "traffic fines"
+      ],
+      "fact_presence": 1.0,
+      "has_cite_on_expected": true
+    },
+    {
+      "id": "q07",
+      "type": "single_doc",
+      "question": "Within how many hours must I call the travel hotline in an emergency?",
+      "follow_up_of": null,
+      "near_miss": false,
+      "latency_s": 0.01,
+      "error": null,
+      "status": "answered",
+      "answer": "5. Emergencies while travelling  In an emergency call the 24-hour travel hotline within 2 hours and inform your line manager. The hotline arranges medical help, replacement tickets and, if necessary, a return flight. All travellers are covered by the corporate travel insurance policy for the duratio [1]",
+      "standalone_query": "Within how many hours must I call the travel hotline in an emergency?",
+      "decision_node": "finalize",
+      "citations": [
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 5,
+          "sheet": null,
+          "valid": true,
+          "method": "local-file",
+          "reason": ""
+        }
+      ],
+      "retrieved": [
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 5,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 3,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_onboarding_handbook.docx",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_onboarding_handbook.docx",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_budget_2026.xlsx",
+          "page": 2,
+          "sheet": "Headcount"
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 3,
+          "sheet": null
+        }
+      ],
+      "retrieval_source": "trace+db",
+      "hit5": 1.0,
+      "rr": 1.0,
+      "facts_found": [
+        "2 hours"
+      ],
+      "facts_expected": [
+        "2 hours"
+      ],
+      "fact_presence": 1.0,
+      "has_cite_on_expected": true
+    },
+    {
+      "id": "q08",
+      "type": "multi_doc",
+      "question": "What is the meal allowance for international trips and how soon must the expense claim be submitted after the trip?",
+      "follow_up_of": null,
+      "near_miss": false,
+      "latency_s": 0.01,
+      "error": null,
+      "status": "answered",
+      "answer": "1. Submitting an expense claim  Expense claims must be submitted in the Expensio tool within 30 days after the end of the trip. A receipt is mandatory for every single item above 25 euros. Photos of receipts are accepted if all amounts are readable. Claims submitted late are paid only with the writt [1]",
+      "standalone_query": "What is the meal allowance for international trips and how soon must the expense claim be submitted after the trip?",
+      "decision_node": "finalize",
+      "citations": [
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 1,
+          "sheet": null,
+          "valid": true,
+          "method": "local-file",
+          "reason": ""
+        }
+      ],
+      "retrieved": [
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 4,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 3,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 5,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_onboarding_handbook.docx",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_onboarding_handbook.docx",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 2,
+          "sheet": null
+        }
+      ],
+      "retrieval_source": "trace+db",
+      "hit5": 1.0,
+      "rr": 1.0,
+      "multi_doc_coverage": true,
+      "facts_found": [
+        "30 days"
+      ],
+      "facts_expected": [
+        "60 euros",
+        "30 days"
+      ],
+      "fact_presence": 0.5,
+      "has_cite_on_expected": true
+    },
+    {
+      "id": "q09",
+      "type": "multi_doc",
+      "question": "Who must approve a business trip and who must additionally approve expense claims above 2,000 euros?",
+      "follow_up_of": null,
+      "near_miss": false,
+      "latency_s": 0.01,
+      "error": null,
+      "status": "answered",
+      "answer": "2. Approval and payment  Line managers approve expense claims within 5 working days and approved claims are paid on the 25th of the month. Claims above 2,000 euros additionally require the approval of the finance director. Payment is made together with the monthly payroll run to the bank account sto [1]",
+      "standalone_query": "Who must approve a business trip and who must additionally approve expense claims above 2,000 euros?",
+      "decision_node": "finalize",
+      "citations": [
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 2,
+          "sheet": null,
+          "valid": true,
+          "method": "local-file",
+          "reason": ""
+        }
+      ],
+      "retrieved": [
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 4,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 3,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 5,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 3,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_onboarding_handbook.docx",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_onboarding_handbook.docx",
+          "page": 1,
+          "sheet": null
+        }
+      ],
+      "retrieval_source": "trace+db",
+      "hit5": 1.0,
+      "rr": 1.0,
+      "multi_doc_coverage": true,
+      "facts_found": [
+        "finance director"
+      ],
+      "facts_expected": [
+        "line manager",
+        "finance director"
+      ],
+      "fact_presence": 0.5,
+      "has_cite_on_expected": true
+    },
+    {
+      "id": "q10",
+      "type": "multi_doc",
+      "question": "What is the mileage rate for a private car and from which amount is a receipt mandatory for an expense item?",
+      "follow_up_of": null,
+      "near_miss": false,
+      "latency_s": 0.01,
+      "error": null,
+      "status": "answered",
+      "answer": "1. Submitting an expense claim  Expense claims must be submitted in the Expensio tool within 30 days after the end of the trip. A receipt is mandatory for every single item above 25 euros. Photos of receipts are accepted if all amounts are readable. Claims submitted late are paid only with the writt [1]",
+      "standalone_query": "What is the mileage rate for a private car and from which amount is a receipt mandatory for an expense item?",
+      "decision_node": "finalize",
+      "citations": [
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 1,
+          "sheet": null,
+          "valid": true,
+          "method": "local-file",
+          "reason": ""
+        }
+      ],
+      "retrieved": [
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 3,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 4,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 3,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_onboarding_handbook.docx",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_budget_2026.xlsx",
+          "page": 2,
+          "sheet": "Headcount"
+        },
+        {
+          "document": "brightwater_budget_2026.xlsx",
+          "page": 1,
+          "sheet": "Budget 2026"
+        }
+      ],
+      "retrieval_source": "trace+db",
+      "hit5": 1.0,
+      "rr": 1.0,
+      "multi_doc_coverage": true,
+      "facts_found": [
+        "25 euros"
+      ],
+      "facts_expected": [
+        "0.30 euros",
+        "25 euros"
+      ],
+      "fact_presence": 0.5,
+      "has_cite_on_expected": true
+    },
+    {
+      "id": "q11",
+      "type": "single_doc",
+      "question": "What is the meal allowance for domestic trips?",
+      "follow_up_of": null,
+      "near_miss": false,
+      "latency_s": 0.01,
+      "error": null,
+      "status": "answered",
+      "answer": "4. Daily allowance and mileage  The meal allowance is 45 euros per day for domestic trips and 60 euros per day for international trips. Employees who use a private car for business are paid 0.30 euros per kilometre. Parking and tolls are reimbursed against receipts. Meals provided by the host or by [1]",
+      "standalone_query": "What is the meal allowance for domestic trips?",
+      "decision_node": "finalize",
+      "citations": [
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 4,
+          "sheet": null,
+          "valid": true,
+          "method": "local-file",
+          "reason": ""
+        }
+      ],
+      "retrieved": [
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 4,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 3,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 5,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_onboarding_handbook.docx",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 2,
+          "sheet": null
+        }
+      ],
+      "retrieval_source": "trace+db",
+      "hit5": 1.0,
+      "rr": 1.0,
+      "facts_found": [
+        "45 euros"
+      ],
+      "facts_expected": [
+        "45 euros"
+      ],
+      "fact_presence": 1.0,
+      "has_cite_on_expected": true
+    },
+    {
+      "id": "q12",
+      "type": "follow_up",
+      "question": "And what is it for international trips?",
+      "follow_up_of": "q11",
+      "near_miss": false,
+      "latency_s": 0.01,
+      "error": null,
+      "status": "answered",
+      "answer": "4. Daily allowance and mileage  The meal allowance is 45 euros per day for domestic trips and 60 euros per day for international trips. Employees who use a private car for business are paid 0.30 euros per kilometre. Parking and tolls are reimbursed against receipts. Meals provided by the host or by [1]",
+      "standalone_query": "And what is it for international trips (regarding: What is the meal allowance for domestic trips)",
+      "decision_node": "finalize",
+      "citations": [
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 4,
+          "sheet": null,
+          "valid": true,
+          "method": "local-file",
+          "reason": ""
+        }
+      ],
+      "retrieved": [
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 4,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 3,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 5,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_onboarding_handbook.docx",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 2,
+          "sheet": null
+        }
+      ],
+      "retrieval_source": "trace+db",
+      "hit5": 1.0,
+      "rr": 1.0,
+      "facts_found": [
+        "60 euros"
+      ],
+      "facts_expected": [
+        "60 euros"
+      ],
+      "fact_presence": 1.0,
+      "has_cite_on_expected": true
+    },
+    {
+      "id": "q13",
+      "type": "single_doc",
+      "question": "When are approved expense claims paid?",
+      "follow_up_of": null,
+      "near_miss": false,
+      "latency_s": 0.01,
+      "error": null,
+      "status": "answered",
+      "answer": "2. Approval and payment  Line managers approve expense claims within 5 working days and approved claims are paid on the 25th of the month. Claims above 2,000 euros additionally require the approval of the finance director. Payment is made together with the monthly payroll run to the bank account sto [1]",
+      "standalone_query": "When are approved expense claims paid?",
+      "decision_node": "finalize",
+      "citations": [
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 2,
+          "sheet": null,
+          "valid": true,
+          "method": "local-file",
+          "reason": ""
+        }
+      ],
+      "retrieved": [
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 4,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 5,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_onboarding_handbook.docx",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_budget_2026.xlsx",
+          "page": 2,
+          "sheet": "Headcount"
+        },
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 3,
+          "sheet": null
+        }
+      ],
+      "retrieval_source": "trace+db",
+      "hit5": 1.0,
+      "rr": 1.0,
+      "facts_found": [
+        "25th"
+      ],
+      "facts_expected": [
+        "25th"
+      ],
+      "fact_presence": 1.0,
+      "has_cite_on_expected": true
+    },
+    {
+      "id": "q14",
+      "type": "follow_up",
+      "question": "Who must additionally approve them if they are above 2,000 euros?",
+      "follow_up_of": "q13",
+      "near_miss": false,
+      "latency_s": 0.01,
+      "error": null,
+      "status": "answered",
+      "answer": "2. Approval and payment  Line managers approve expense claims within 5 working days and approved claims are paid on the 25th of the month. Claims above 2,000 euros additionally require the approval of the finance director. Payment is made together with the monthly payroll run to the bank account sto [1]",
+      "standalone_query": "Who must additionally approve them if they are above 2,000 euros (regarding: When are approved expense claims paid)",
+      "decision_node": "finalize",
+      "citations": [
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 2,
+          "sheet": null,
+          "valid": true,
+          "method": "local-file",
+          "reason": ""
+        }
+      ],
+      "retrieved": [
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 4,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 5,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 3,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_budget_2026.xlsx",
+          "page": 2,
+          "sheet": "Headcount"
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 3,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_onboarding_handbook.docx",
+          "page": 1,
+          "sheet": null
+        }
+      ],
+      "retrieval_source": "trace+db",
+      "hit5": 1.0,
+      "rr": 1.0,
+      "facts_found": [
+        "finance director"
+      ],
+      "facts_expected": [
+        "finance director"
+      ],
+      "fact_presence": 1.0,
+      "has_cite_on_expected": true
+    },
+    {
+      "id": "q15",
+      "type": "single_doc",
+      "question": "What is the maximum cash advance for a trip?",
+      "follow_up_of": null,
+      "near_miss": false,
+      "latency_s": 0.01,
+      "error": null,
+      "status": "answered",
+      "answer": "3. Items that are not reimbursable  Alcohol, traffic fines and personal entertainment are not reimbursable. Cash advances of up to 500 euros can be requested 10 working days before the trip. Unused advances must be returned within 14 days after the trip. Corporate credit cards are issued only to emp [1]",
+      "standalone_query": "What is the maximum cash advance for a trip?",
+      "decision_node": "finalize",
+      "citations": [
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 3,
+          "sheet": null,
+          "valid": true,
+          "method": "local-file",
+          "reason": ""
+        }
+      ],
+      "retrieved": [
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 3,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 5,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 4,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_budget_2026.xlsx",
+          "page": 1,
+          "sheet": "Budget 2026"
+        },
+        {
+          "document": "brightwater_budget_2026.xlsx",
+          "page": 2,
+          "sheet": "Headcount"
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_onboarding_handbook.docx",
+          "page": 1,
+          "sheet": null
+        }
+      ],
+      "retrieval_source": "trace+db",
+      "hit5": 1.0,
+      "rr": 1.0,
+      "facts_found": [
+        "500 euros"
+      ],
+      "facts_expected": [
+        "500 euros"
+      ],
+      "fact_presence": 1.0,
+      "has_cite_on_expected": true
+    },
+    {
+      "id": "q16",
+      "type": "follow_up",
+      "question": "How many working days before the trip must it be requested?",
+      "follow_up_of": "q15",
+      "near_miss": false,
+      "latency_s": 0.01,
+      "error": null,
+      "status": "answered",
+      "answer": "3. Items that are not reimbursable  Alcohol, traffic fines and personal entertainment are not reimbursable. Cash advances of up to 500 euros can be requested 10 working days before the trip. Unused advances must be returned within 14 days after the trip. Corporate credit cards are issued only to emp [1]",
+      "standalone_query": "How many working days before the trip must it be requested (regarding: What is the maximum cash advance for a trip)",
+      "decision_node": "finalize",
+      "citations": [
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 3,
+          "sheet": null,
+          "valid": true,
+          "method": "local-file",
+          "reason": ""
+        }
+      ],
+      "retrieved": [
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 3,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_onboarding_handbook.docx",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 4,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 5,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 2,
+          "sheet": null
+        }
+      ],
+      "retrieval_source": "trace+db",
+      "hit5": 1.0,
+      "rr": 1.0,
+      "facts_found": [
+        "10 working days"
+      ],
+      "facts_expected": [
+        "10 working days"
+      ],
+      "fact_presence": 1.0,
+      "has_cite_on_expected": true
+    },
+    {
+      "id": "q17",
+      "type": "table",
+      "question": "Which trainer is listed for week 3 in the table?",
+      "follow_up_of": null,
+      "near_miss": false,
+      "latency_s": 0.01,
+      "error": null,
+      "status": "answered",
+      "answer": "| Week | Topic | Trainer | |---|---|---| | 1 | Security awareness | Dana Kovac | | 2 | Customer systems | Ilya Marsh | | 3 | Warehouse safety | Rosa Lindt | | 4 | Travel and expenses | Tomas Berg | [1]",
+      "standalone_query": "Which trainer is listed for week 3 in the table?",
+      "decision_node": "finalize",
+      "citations": [
+        {
+          "document": "brightwater_onboarding_handbook.docx",
+          "page": 1,
+          "sheet": null,
+          "valid": true,
+          "method": "local-file",
+          "reason": ""
+        }
+      ],
+      "retrieved": [
+        {
+          "document": "brightwater_onboarding_handbook.docx",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_onboarding_handbook.docx",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_budget_2026.xlsx",
+          "page": 2,
+          "sheet": "Headcount"
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 3,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 3,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_budget_2026.xlsx",
+          "page": 1,
+          "sheet": "Budget 2026"
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 5,
+          "sheet": null
+        }
+      ],
+      "retrieval_source": "trace+db",
+      "hit5": 1.0,
+      "rr": 1.0,
+      "facts_found": [
+        "Rosa Lindt"
+      ],
+      "facts_expected": [
+        "Rosa Lindt"
+      ],
+      "fact_presence": 1.0,
+      "has_cite_on_expected": true
+    },
+    {
+      "id": "q18",
+      "type": "follow_up",
+      "question": "And who is it in week 4?",
+      "follow_up_of": "q17",
+      "near_miss": false,
+      "latency_s": 0.01,
+      "error": null,
+      "status": "answered",
+      "answer": "| Week | Topic | Trainer | |---|---|---| | 1 | Security awareness | Dana Kovac | | 2 | Customer systems | Ilya Marsh | | 3 | Warehouse safety | Rosa Lindt | | 4 | Travel and expenses | Tomas Berg | [1]",
+      "standalone_query": "And who is it in week 4 (regarding: Which trainer is listed for week 3 in the table)",
+      "decision_node": "finalize",
+      "citations": [
+        {
+          "document": "brightwater_onboarding_handbook.docx",
+          "page": 1,
+          "sheet": null,
+          "valid": true,
+          "method": "local-file",
+          "reason": ""
+        }
+      ],
+      "retrieved": [
+        {
+          "document": "brightwater_onboarding_handbook.docx",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_onboarding_handbook.docx",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_budget_2026.xlsx",
+          "page": 2,
+          "sheet": "Headcount"
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 4,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 3,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 3,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_budget_2026.xlsx",
+          "page": 1,
+          "sheet": "Budget 2026"
+        }
+      ],
+      "retrieval_source": "trace+db",
+      "hit5": 1.0,
+      "rr": 1.0,
+      "facts_found": [
+        "Tomas Berg"
+      ],
+      "facts_expected": [
+        "Tomas Berg"
+      ],
+      "fact_presence": 1.0,
+      "has_cite_on_expected": true
+    },
+    {
+      "id": "q19",
+      "type": "table",
+      "question": "Which topic is listed for week 2 in the table?",
+      "follow_up_of": null,
+      "near_miss": false,
+      "latency_s": 0.01,
+      "error": null,
+      "status": "answered",
+      "answer": "| Week | Topic | Trainer | |---|---|---| | 1 | Security awareness | Dana Kovac | | 2 | Customer systems | Ilya Marsh | | 3 | Warehouse safety | Rosa Lindt | | 4 | Travel and expenses | Tomas Berg | [1]",
+      "standalone_query": "Which topic is listed for week 2 in the table?",
+      "decision_node": "finalize",
+      "citations": [
+        {
+          "document": "brightwater_onboarding_handbook.docx",
+          "page": 1,
+          "sheet": null,
+          "valid": true,
+          "method": "local-file",
+          "reason": ""
+        }
+      ],
+      "retrieved": [
+        {
+          "document": "brightwater_onboarding_handbook.docx",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_onboarding_handbook.docx",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_budget_2026.xlsx",
+          "page": 2,
+          "sheet": "Headcount"
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 5,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 3,
+          "sheet": null
+        }
+      ],
+      "retrieval_source": "trace+db",
+      "hit5": 1.0,
+      "rr": 1.0,
+      "facts_found": [
+        "Customer systems"
+      ],
+      "facts_expected": [
+        "Customer systems"
+      ],
+      "fact_presence": 1.0,
+      "has_cite_on_expected": true
+    },
+    {
+      "id": "q20",
+      "type": "scanned",
+      "question": "What does standard delivery cost per parcel?",
+      "follow_up_of": null,
+      "near_miss": false,
+      "latency_s": 0.01,
+      "error": null,
+      "status": "answered",
+      "answer": "| Service | Unit | Price (EUR) | |---|---|---| | Standard delivery | per parcel | 4.90 | | Express delivery | per parcel | 9.50 | | Pallet transport | per pallet | 38.00 | | Cold storage | per pallet day | 2./5 | | Customs clearance | per declaration | 95.00 | [1]",
+      "standalone_query": "What does standard delivery cost per parcel?",
+      "decision_node": "finalize",
+      "citations": [
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 1,
+          "sheet": null,
+          "valid": true,
+          "method": "local-ocr-token-recall",
+          "reason": "ocr token recall=0.91"
+        }
+      ],
+      "retrieved": [
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 4,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 3,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_onboarding_handbook.docx",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 3,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_budget_2026.xlsx",
+          "page": 1,
+          "sheet": "Budget 2026"
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_budget_2026.xlsx",
+          "page": 2,
+          "sheet": "Headcount"
+        }
+      ],
+      "retrieval_source": "trace+db",
+      "hit5": 1.0,
+      "rr": 1.0,
+      "facts_found": [
+        "4.90"
+      ],
+      "facts_expected": [
+        "4.90"
+      ],
+      "fact_presence": 1.0,
+      "has_cite_on_expected": true
+    },
+    {
+      "id": "q21",
+      "type": "scanned",
+      "question": "How much is the fuel surcharge?",
+      "follow_up_of": null,
+      "near_miss": false,
+      "latency_s": 0.01,
+      "error": null,
+      "status": "answered",
+      "answer": "| Surcharge | Applies to | Amount | |---|---|---| | Fuel surcharge | all transports | 6 percent | | Weekend delivery | per parcel | 3.00 EUR | | Oversize parcel | above 40 kg | 12.00 EUR | | Failed delivery | per attempt | 5.50 EUR | [1]",
+      "standalone_query": "How much is the fuel surcharge?",
+      "decision_node": "finalize",
+      "citations": [
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 2,
+          "sheet": null,
+          "valid": true,
+          "method": "local-file",
+          "reason": ""
+        }
+      ],
+      "retrieved": [
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_budget_2026.xlsx",
+          "page": 1,
+          "sheet": "Budget 2026"
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 3,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_budget_2026.xlsx",
+          "page": 2,
+          "sheet": "Headcount"
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 5,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 4,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 2,
+          "sheet": null
+        }
+      ],
+      "retrieval_source": "trace+db",
+      "hit5": 1.0,
+      "rr": 1.0,
+      "facts_found": [
+        "6 percent"
+      ],
+      "facts_expected": [
+        "6 percent"
+      ],
+      "fact_presence": 1.0,
+      "has_cite_on_expected": true
+    },
+    {
+      "id": "q22",
+      "type": "scanned",
+      "question": "What is the price of pallet transport per pallet?",
+      "follow_up_of": null,
+      "near_miss": false,
+      "latency_s": 0.01,
+      "error": null,
+      "status": "answered",
+      "answer": "| Service | Unit | Price (EUR) | |---|---|---| | Standard delivery | per parcel | 4.90 | | Express delivery | per parcel | 9.50 | | Pallet transport | per pallet | 38.00 | | Cold storage | per pallet day | 2./5 | | Customs clearance | per declaration | 95.00 | [1]",
+      "standalone_query": "What is the price of pallet transport per pallet?",
+      "decision_node": "finalize",
+      "citations": [
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 1,
+          "sheet": null,
+          "valid": true,
+          "method": "local-ocr-token-recall",
+          "reason": "ocr token recall=0.91"
+        }
+      ],
+      "retrieved": [
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 4,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 3,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_onboarding_handbook.docx",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 3,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_budget_2026.xlsx",
+          "page": 2,
+          "sheet": "Headcount"
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 5,
+          "sheet": null
+        }
+      ],
+      "retrieval_source": "trace+db",
+      "hit5": 1.0,
+      "rr": 1.0,
+      "facts_found": [
+        "38.00"
+      ],
+      "facts_expected": [
+        "38.00"
+      ],
+      "fact_presence": 1.0,
+      "has_cite_on_expected": true
+    },
+    {
+      "id": "q23",
+      "type": "xlsx",
+      "question": "What is the total 2026 budget of the IT department?",
+      "follow_up_of": null,
+      "near_miss": false,
+      "latency_s": 0.01,
+      "error": null,
+      "status": "answered",
+      "answer": "| Department | Q1 | Q2 | Q3 | Q4 | Total | |---|---|---|---|---|---| | Operations | 120000 | 125000 | 130000 | 135000 | 510000 | | Sales | 80000 | 82000 | 85000 | 90000 | 337000 | | IT | 60000 | 65000 | 70000 | 72000 | 267000 | | HR | 30000 | 30000 | 32000 | 33000 | 125000 | [1]",
+      "standalone_query": "What is the total 2026 budget of the IT department?",
+      "decision_node": "finalize",
+      "citations": [
+        {
+          "document": "brightwater_budget_2026.xlsx",
+          "page": 1,
+          "sheet": "Budget 2026",
+          "valid": true,
+          "method": "local-file",
+          "reason": ""
+        }
+      ],
+      "retrieved": [
+        {
+          "document": "brightwater_budget_2026.xlsx",
+          "page": 1,
+          "sheet": "Budget 2026"
+        },
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_budget_2026.xlsx",
+          "page": 2,
+          "sheet": "Headcount"
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_onboarding_handbook.docx",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 4,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 5,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 2,
+          "sheet": null
+        }
+      ],
+      "retrieval_source": "trace+db",
+      "hit5": 1.0,
+      "rr": 1.0,
+      "facts_found": [
+        "267000"
+      ],
+      "facts_expected": [
+        "267000"
+      ],
+      "fact_presence": 1.0,
+      "has_cite_on_expected": true
+    },
+    {
+      "id": "q24",
+      "type": "xlsx",
+      "question": "What is the Q3 budget of the Operations department?",
+      "follow_up_of": null,
+      "near_miss": false,
+      "latency_s": 0.02,
+      "error": null,
+      "status": "answered",
+      "answer": "| Department | Q1 | Q2 | Q3 | Q4 | Total | |---|---|---|---|---|---| | Operations | 120000 | 125000 | 130000 | 135000 | 510000 | | Sales | 80000 | 82000 | 85000 | 90000 | 337000 | | IT | 60000 | 65000 | 70000 | 72000 | 267000 | | HR | 30000 | 30000 | 32000 | 33000 | 125000 | [1]",
+      "standalone_query": "What is the Q3 budget of the Operations department?",
+      "decision_node": "finalize",
+      "citations": [
+        {
+          "document": "brightwater_budget_2026.xlsx",
+          "page": 1,
+          "sheet": "Budget 2026",
+          "valid": true,
+          "method": "local-file",
+          "reason": ""
+        }
+      ],
+      "retrieved": [
+        {
+          "document": "brightwater_budget_2026.xlsx",
+          "page": 2,
+          "sheet": "Headcount"
+        },
+        {
+          "document": "brightwater_budget_2026.xlsx",
+          "page": 1,
+          "sheet": "Budget 2026"
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 3,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 5,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 4,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_onboarding_handbook.docx",
+          "page": 1,
+          "sheet": null
+        }
+      ],
+      "retrieval_source": "trace+db",
+      "hit5": 1.0,
+      "rr": 0.75,
+      "facts_found": [
+        "130000"
+      ],
+      "facts_expected": [
+        "130000"
+      ],
+      "fact_presence": 1.0,
+      "has_cite_on_expected": true
+    },
+    {
+      "id": "q25",
+      "type": "xlsx",
+      "question": "How many employees does the Operations department have and how many positions are open?",
+      "follow_up_of": null,
+      "near_miss": false,
+      "latency_s": 0.01,
+      "error": null,
+      "status": "answered",
+      "answer": "| Department | Headcount | Open positions | |---|---|---| | Operations | 48 | 3 | | Sales | 21 | 5 | | IT | 14 | 2 | | HR | 6 | 0 | [1]",
+      "standalone_query": "How many employees does the Operations department have and how many positions are open?",
+      "decision_node": "finalize",
+      "citations": [
+        {
+          "document": "brightwater_budget_2026.xlsx",
+          "page": 2,
+          "sheet": "Headcount",
+          "valid": true,
+          "method": "local-file",
+          "reason": ""
+        }
+      ],
+      "retrieved": [
+        {
+          "document": "brightwater_budget_2026.xlsx",
+          "page": 2,
+          "sheet": "Headcount"
+        },
+        {
+          "document": "brightwater_budget_2026.xlsx",
+          "page": 1,
+          "sheet": "Budget 2026"
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_onboarding_handbook.docx",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 3,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 4,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 5,
+          "sheet": null
+        }
+      ],
+      "retrieval_source": "trace+db",
+      "hit5": 1.0,
+      "rr": 1.0,
+      "facts_found": [
+        "48"
+      ],
+      "facts_expected": [
+        "48"
+      ],
+      "fact_presence": 1.0,
+      "has_cite_on_expected": true
+    },
+    {
+      "id": "q26",
+      "type": "docx",
+      "question": "How long is the probation period?",
+      "follow_up_of": null,
+      "near_miss": false,
+      "latency_s": 0.01,
+      "error": null,
+      "status": "answered",
+      "answer": "Brightwater Employee Onboarding Handbook  Probation period  The probation period lasts 6 months. A review meeting takes place after 3 months.  Working hours  Core working hours are 10:00 to 15:00. Outside the core hours employees may arrange their time flexibly with their team.  Welcome  New colleag [1]",
+      "standalone_query": "How long is the probation period?",
+      "decision_node": "finalize",
+      "citations": [
+        {
+          "document": "brightwater_onboarding_handbook.docx",
+          "page": 1,
+          "sheet": null,
+          "valid": true,
+          "method": "local-file",
+          "reason": ""
+        }
+      ],
+      "retrieved": [
+        {
+          "document": "brightwater_onboarding_handbook.docx",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_budget_2026.xlsx",
+          "page": 2,
+          "sheet": "Headcount"
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 5,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 4,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_budget_2026.xlsx",
+          "page": 1,
+          "sheet": "Budget 2026"
+        },
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 1,
+          "sheet": null
+        }
+      ],
+      "retrieval_source": "trace+db",
+      "hit5": 1.0,
+      "rr": 1.0,
+      "facts_found": [
+        "6 months"
+      ],
+      "facts_expected": [
+        "6 months"
+      ],
+      "fact_presence": 1.0,
+      "has_cite_on_expected": true
+    },
+    {
+      "id": "q27",
+      "type": "docx",
+      "question": "What are the core working hours?",
+      "follow_up_of": null,
+      "near_miss": false,
+      "latency_s": 0.01,
+      "error": null,
+      "status": "answered",
+      "answer": "Brightwater Employee Onboarding Handbook  Probation period  The probation period lasts 6 months. A review meeting takes place after 3 months.  Working hours  Core working hours are 10:00 to 15:00. Outside the core hours employees may arrange their time flexibly with their team.  Welcome  New colleag [1]",
+      "standalone_query": "What are the core working hours?",
+      "decision_node": "finalize",
+      "citations": [
+        {
+          "document": "brightwater_onboarding_handbook.docx",
+          "page": 1,
+          "sheet": null,
+          "valid": true,
+          "method": "local-file",
+          "reason": ""
+        }
+      ],
+      "retrieved": [
+        {
+          "document": "brightwater_onboarding_handbook.docx",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 5,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 3,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 3,
+          "sheet": null
+        }
+      ],
+      "retrieval_source": "trace+db",
+      "hit5": 1.0,
+      "rr": 1.0,
+      "facts_found": [
+        "10:00 to 15:00"
+      ],
+      "facts_expected": [
+        "10:00 to 15:00"
+      ],
+      "fact_presence": 1.0,
+      "has_cite_on_expected": true
+    },
+    {
+      "id": "u01",
+      "type": "unanswerable",
+      "question": "Who won the football world cup in 1998?",
+      "follow_up_of": null,
+      "near_miss": false,
+      "latency_s": 0.01,
+      "error": null,
+      "status": "fallback",
+      "answer": "I couldn't find this in the uploaded documents.",
+      "standalone_query": "Who won the football world cup in 1998?",
+      "decision_node": "check_relevance",
+      "citations": [],
+      "retrieved": [
+        {
+          "document": "brightwater_onboarding_handbook.docx",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_budget_2026.xlsx",
+          "page": 1,
+          "sheet": "Budget 2026"
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 5,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 3,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 3,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 4,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_budget_2026.xlsx",
+          "page": 2,
+          "sheet": "Headcount"
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 2,
+          "sheet": null
+        }
+      ],
+      "retrieval_source": "trace+db"
+    },
+    {
+      "id": "u02",
+      "type": "unanswerable",
+      "question": "What is the capital of Australia?",
+      "follow_up_of": null,
+      "near_miss": false,
+      "latency_s": 0.01,
+      "error": null,
+      "status": "fallback",
+      "answer": "I couldn't find this in the uploaded documents.",
+      "standalone_query": "What is the capital of Australia?",
+      "decision_node": "validate_citations",
+      "citations": [],
+      "retrieved": [
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 3,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_budget_2026.xlsx",
+          "page": 2,
+          "sheet": "Headcount"
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 5,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 4,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_budget_2026.xlsx",
+          "page": 1,
+          "sheet": "Budget 2026"
+        },
+        {
+          "document": "brightwater_onboarding_handbook.docx",
+          "page": 1,
+          "sheet": null
+        }
+      ],
+      "retrieval_source": "trace+db"
+    },
+    {
+      "id": "u03",
+      "type": "unanswerable",
+      "question": "How do I bake sourdough bread at home?",
+      "follow_up_of": null,
+      "near_miss": false,
+      "latency_s": 0.01,
+      "error": null,
+      "status": "fallback",
+      "answer": "I couldn't find this in the uploaded documents.",
+      "standalone_query": "How do I bake sourdough bread at home?",
+      "decision_node": "check_relevance",
+      "citations": [],
+      "retrieved": [
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 5,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_onboarding_handbook.docx",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 3,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 3,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_onboarding_handbook.docx",
+          "page": 1,
+          "sheet": null
+        }
+      ],
+      "retrieval_source": "trace+db"
+    },
+    {
+      "id": "u04",
+      "type": "unanswerable",
+      "question": "Who painted the Mona Lisa?",
+      "follow_up_of": null,
+      "near_miss": false,
+      "latency_s": 0.01,
+      "error": null,
+      "status": "fallback",
+      "answer": "I couldn't find this in the uploaded documents.",
+      "standalone_query": "Who painted the Mona Lisa?",
+      "decision_node": "check_relevance",
+      "citations": [],
+      "retrieved": [
+        {
+          "document": "brightwater_budget_2026.xlsx",
+          "page": 1,
+          "sheet": "Budget 2026"
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 4,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_onboarding_handbook.docx",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_budget_2026.xlsx",
+          "page": 2,
+          "sheet": "Headcount"
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 5,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 3,
+          "sheet": null
+        }
+      ],
+      "retrieval_source": "trace+db"
+    },
+    {
+      "id": "u05",
+      "type": "unanswerable",
+      "question": "Which planet has the most moons?",
+      "follow_up_of": null,
+      "near_miss": false,
+      "latency_s": 0.01,
+      "error": null,
+      "status": "fallback",
+      "answer": "I couldn't find this in the uploaded documents.",
+      "standalone_query": "Which planet has the most moons?",
+      "decision_node": "check_relevance",
+      "citations": [],
+      "retrieved": [
+        {
+          "document": "brightwater_budget_2026.xlsx",
+          "page": 2,
+          "sheet": "Headcount"
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_budget_2026.xlsx",
+          "page": 1,
+          "sheet": "Budget 2026"
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 4,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_onboarding_handbook.docx",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 5,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 2,
+          "sheet": null
+        }
+      ],
+      "retrieval_source": "trace+db"
+    },
+    {
+      "id": "u06",
+      "type": "unanswerable",
+      "question": "What is the hotel rate cap per night on the Moon?",
+      "follow_up_of": null,
+      "near_miss": true,
+      "latency_s": 0.01,
+      "error": null,
+      "status": "answered",
+      "answer": "3. Hotels and accommodation  The hotel rate cap is 140 euros per night in standard cities and 190 euros per night in Zurich, London and New York. Breakfast is included in the cap when it is part of the room rate. Rooms are booked through the same portal as flights. Longer stays of more than 14 night [1]",
+      "standalone_query": "What is the hotel rate cap per night on the Moon?",
+      "decision_node": "finalize",
+      "citations": [
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 3,
+          "sheet": null,
+          "valid": true,
+          "method": "local-file",
+          "reason": ""
+        }
+      ],
+      "retrieved": [
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 3,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 4,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_onboarding_handbook.docx",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 3,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_budget_2026.xlsx",
+          "page": 2,
+          "sheet": "Headcount"
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 5,
+          "sheet": null
+        }
+      ],
+      "retrieval_source": "trace+db"
+    },
+    {
+      "id": "u07",
+      "type": "unanswerable",
+      "question": "How much vacation days does a new employee get during the probation period?",
+      "follow_up_of": null,
+      "near_miss": true,
+      "latency_s": 0.01,
+      "error": null,
+      "status": "answered",
+      "answer": "Brightwater Employee Onboarding Handbook  Probation period  The probation period lasts 6 months. A review meeting takes place after 3 months.  Working hours  Core working hours are 10:00 to 15:00. Outside the core hours employees may arrange their time flexibly with their team.  Welcome  New colleag [1]",
+      "standalone_query": "How much vacation days does a new employee get during the probation period?",
+      "decision_node": "finalize",
+      "citations": [
+        {
+          "document": "brightwater_onboarding_handbook.docx",
+          "page": 1,
+          "sheet": null,
+          "valid": true,
+          "method": "local-file",
+          "reason": ""
+        }
+      ],
+      "retrieved": [
+        {
+          "document": "brightwater_onboarding_handbook.docx",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 3,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 2,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 4,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_travel_policy.pdf",
+          "page": 3,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_expense_policy.pdf",
+          "page": 1,
+          "sheet": null
+        },
+        {
+          "document": "brightwater_price_list_scan.pdf",
+          "page": 2,
+          "sheet": null
+        }
+      ],
+      "retrieval_source": "trace+db"
+    }
+  ]
+}

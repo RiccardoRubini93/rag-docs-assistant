@@ -1,0 +1,13 @@
+.env
+.DS_Store
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+node_modules/
+dist/
+e2e/report/
+e2e/test-results/
+*.whl
+*.zip
+*.egg-info/
