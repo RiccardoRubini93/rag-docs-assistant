@@ -61,3 +61,6 @@ Prompt must contain `[N] (document: x, page: P) text` source blocks and a final 
 
 ## Auth
 Set `API_KEY` to require an `X-API-Key` header on `/api/v1/*`.
+
+## License
+MIT, see [LICENSE](LICENSE). All sample data is synthetic and the companies are fictitious.
